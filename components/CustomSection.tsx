@@ -50,7 +50,7 @@ Bisa minta informasi lebih lanjut?`
     {
       icon: Upload,
       title: "Upload Desain",
-      desc: "Bisa kirim file PNG, JPG, AI, atau PDF.",
+      desc: "Bisa kirim file PNG, JPG, atau PDF.",
     },
     {
       icon: Clock,
@@ -168,7 +168,7 @@ Bisa minta informasi lebih lanjut?`
 
             <h3 className="text-3xl font-bold text-purple-700">
 
-              3-7 Hari
+              3-4 Hari
 
             </h3>
 

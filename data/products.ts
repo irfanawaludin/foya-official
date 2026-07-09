@@ -40,7 +40,7 @@ export const products: Product[] = [
     priceFormatted: "Rp 85.000",
     description: "Kaos dengan desain custom yang bisa kamu pilih sendiri. Bahan cotton combed 24s, nyaman dan cocok untuk berbagai aktivitas.",
     sizes: ["S", "M", "L", "XL", "XXL"],
-    image: "/products/graphic-drop.jpg",
+    image: "/products/kaos3.png",
     badge: "Custom Design",
     category: "Graphic",
   },

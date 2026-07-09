@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { Gem, Wind, Sparkles, Scissors, Heart, MapPin } from "lucide-react";
 
 const features = [
-  { icon: Gem, title: "Bahan Premium", desc: "Cotton combed 30s pilihan, adem dan tidak mudah kusut." },
+  { icon: Gem, title: "Bahan Premium", desc: "Cotton combed 20s pilihan, adem dan tidak mudah kusut." },
   { icon: Wind, title: "Nyaman Dipakai", desc: "Potongan sempurna untuk berbagai aktivitas harianmu." },
   { icon: Sparkles, title: "Desain Eksklusif", desc: "Setiap desain original, tidak akan kamu temukan di tempat lain." },
   { icon: Scissors, title: "Jahitan Rapi", desc: "Proses produksi teliti, setiap detail dijaga kualitasnya." },

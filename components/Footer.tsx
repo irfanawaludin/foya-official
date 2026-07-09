@@ -151,7 +151,7 @@ export default function Footer() {
               </p>
 
               <p>
-                Every day : 08.00 - 22.00 WIB
+                Every day : 24 hours
               </p>
 
             </div>
